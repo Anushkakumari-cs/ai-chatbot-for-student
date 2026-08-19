@@ -1,0 +1,4 @@
+Flask
+scikit-learn
+mysql-connector-python
+nltk
